@@ -1,0 +1,26 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+
+# Secrets and local config — never commit credentials
+.env
+.env.*
+*.pem
+*.p8
+*.key
+config.toml
+connections.toml
+
+# Logs and temp files
+*.log
+*.tmp
+__pycache__/
+
+# SnowSQL local history
+.snowsql/
+history
